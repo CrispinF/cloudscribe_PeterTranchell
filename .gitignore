@@ -280,3 +280,6 @@ __pycache__/
 # Generated folder-gallery thumbnails. These are derived from the originals in
 # the same folder and are rebuilt on demand, so they must not be committed.
 **/siteuploadfiles/**/thumbnails/**
+
+# SixLabors non-profit free licence file
+**/sixlabors.lic

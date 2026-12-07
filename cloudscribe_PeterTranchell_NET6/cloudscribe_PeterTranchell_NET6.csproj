@@ -158,7 +158,8 @@
   <ItemGroup Label="Package References">
 
     <PackageReference Include="MailKit" Version="4.17.0" />
-    <PackageReference Include="SixLabors.ImageSharp" Version="4.1.2" />
+    <!-- commented out pending free licence application... now received sixlabors.lic -->
+     <PackageReference Include="SixLabors.ImageSharp" Version="4.1.2" /> 
 
     <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.0" />
 
