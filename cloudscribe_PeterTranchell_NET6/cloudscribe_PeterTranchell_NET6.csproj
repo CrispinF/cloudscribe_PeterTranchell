@@ -161,7 +161,7 @@
     <!-- commented out pending free licence application... now received sixlabors.lic -->
      <PackageReference Include="SixLabors.ImageSharp" Version="4.1.2" /> 
 
-    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" Version="10.0.16" />
 
     <PackageReference Include="cloudscribe.Core.Web" Version="10.0.*" />
     <PackageReference Include="cloudscribe.Core.CompiledViews.Bootstrap5" Version="10.0.*" />
